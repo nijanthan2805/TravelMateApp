@@ -1,9 +1,13 @@
 
 package org.example;
 
+import org.example.util.DBConnection;
+import java.sql.Connection;
+
 import org.example.entity.*;
 import org.example.service.ReportGenerator;
 
+import java.sql.SQLException;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -12,7 +16,11 @@ import java.util.Map;
 
 public class App {
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws SQLException {
+
+        Connection con = DBConnection.getConnection();
+
+        System.out.println("Connection status: " + !con.isClosed());
 
         System.out.println("===== TRAVELMATE BOOKING SYSTEM =====");
 
