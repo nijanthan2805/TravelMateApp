@@ -1,7 +1,7 @@
 
-package org.example.service;
+package com.hexaware.travelmate.report;
 
-import org.example.entity.*;
+import com.hexaware.travelmate.entity.*;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

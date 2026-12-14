@@ -1,6 +1,6 @@
-package org.example;
+package com.hexaware.travelmate;
 
-import org.example.dao.CustomerDAO;
+import com.hexaware.travelmate.dao.CustomerDAO;
 
 public class DatabaseTest {
 

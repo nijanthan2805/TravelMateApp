@@ -1,7 +1,7 @@
 
-package org.example.dao;
+package com.hexaware.travelmate.dao;
 
-import org.example.util.DBConnection;
+import com.hexaware.travelmate.util.DBConnection;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

@@ -1,5 +1,5 @@
 
-package org.example.util;
+package com.hexaware.travelmate.util;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

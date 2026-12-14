@@ -1,4 +1,4 @@
-package org.example.entity;
+package com.hexaware.travelmate.entity;
 
 import java.math.BigDecimal;
 

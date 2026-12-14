@@ -1,4 +1,4 @@
-package org.example.entity;
+package com.hexaware.travelmate.entity;
 
 import java.util.ArrayList;
 import java.util.List;

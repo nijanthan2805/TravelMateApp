@@ -1,5 +1,5 @@
 
-package org.example.util;
+package com.hexaware.travelmate.util;
 
 import java.io.InputStream;
 import java.util.Properties;

@@ -1,11 +1,10 @@
 
-package org.example;
+package com.hexaware.travelmate.main;
 
-import org.example.util.DBConnection;
+import com.hexaware.travelmate.entity.*;
+import com.hexaware.travelmate.util.DBConnection;
 import java.sql.Connection;
-
-import org.example.entity.*;
-import org.example.service.ReportGenerator;
+import com.hexaware.travelmate.report.ReportGenerator;
 
 import java.sql.SQLException;
 import java.time.LocalDate;

@@ -1,4 +1,4 @@
-package org.example;
+package com.hexaware.travelmate;
 
 import junit.framework.Test;
 import junit.framework.TestCase;

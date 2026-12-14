@@ -1,4 +1,4 @@
-package org.example.entity;
+package com.hexaware.travelmate.entity;
 
 import java.time.LocalDate;
 import java.math.BigDecimal;
